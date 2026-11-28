@@ -1,0 +1,57 @@
+name: hourly-collect
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour at :17 (off the busy top of the hour)
+  workflow_dispatch:       # "Run workflow" button for manual runs
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: |
+          pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install -r requirements.txt
+          yolo settings sync=False
+
+      - name: Cache detector model
+        uses: actions/cache@v4
+        with:
+          path: .models
+          key: yolo-${{ hashFiles('freightdata/detect.py') }}
+
+      - name: Border wait times
+        run: python scripts/collect_border.py
+        continue-on-error: true
+
+      - name: Camera counts
+        run: python scripts/collect_cameras.py
+
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -q -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep 5
+          done
+          exit 1

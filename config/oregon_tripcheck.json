@@ -1,0 +1,1839 @@
+{
+ "source": "Oregon DOT TripCheck camera inventory, via the MIT-licensed God's Eye View catalog (config/cctv_sources.world-image-cameras.json). Images: Camera courtesy of ODOT.",
+ "cameras": [
+  {
+   "id": "world-or-943",
+   "name": "Coburg - I-5 at Van Duyn Rd",
+   "lat": 44.13704,
+   "lon": -123.0514,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Van Duyn Rd N_pid4249.jpg"
+  },
+  {
+   "id": "world-or-1039",
+   "name": "I-205 at I-5 Ramps",
+   "lat": 45.36985,
+   "lon": -122.75002,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-205 at I-5 Ramps_pid4459.jpg"
+  },
+  {
+   "id": "world-or-270",
+   "name": "I-5 California at Black Butte",
+   "lat": 41.38202,
+   "lon": -122.37478,
+   "url": "https://www.tripcheck.com/roadcams/cams/BlackButte_pid607.jpg"
+  },
+  {
+   "id": "world-or-265",
+   "name": "I-5 California at Hilt",
+   "lat": 41.99306,
+   "lon": -122.60975,
+   "url": "https://www.tripcheck.com/roadcams/cams/Hilt_pid611.jpg"
+  },
+  {
+   "id": "world-or-264",
+   "name": "I-5 California at North Hilt",
+   "lat": 41.99627,
+   "lon": -122.61042,
+   "url": "https://www.tripcheck.com/roadcams/cams/NorthHilt_pid613.jpg"
+  },
+  {
+   "id": "world-or-269",
+   "name": "I-5 California at North Weed",
+   "lat": 41.42947,
+   "lon": -122.40259,
+   "url": "https://www.tripcheck.com/roadcams/cams/NorthWeed_pid614.jpg"
+  },
+  {
+   "id": "world-or-267",
+   "name": "I-5 California at South Yreka",
+   "lat": 41.68597,
+   "lon": -122.63559,
+   "url": "https://www.tripcheck.com/roadcams/cams/WaltersRd_pid615.jpg"
+  },
+  {
+   "id": "world-or-268",
+   "name": "I-5 California at Weed Airport",
+   "lat": 41.47444,
+   "lon": -122.45306,
+   "url": "https://www.tripcheck.com/roadcams/cams/WeedAirport_pid616.jpg"
+  },
+  {
+   "id": "world-or-266",
+   "name": "I-5 California at Yreka",
+   "lat": 41.73194,
+   "lon": -122.63271,
+   "url": "https://www.tripcheck.com/roadcams/cams/Yreka_pid617.jpg"
+  },
+  {
+   "id": "world-or-363",
+   "name": "I-5 Near Goshen",
+   "lat": 43.97546,
+   "lon": -123.00999,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5@Goshen_pid1504.jpg"
+  },
+  {
+   "id": "world-or-231",
+   "name": "I-5 Salem at Exit 258",
+   "lat": 44.98434,
+   "lon": -122.99357,
+   "url": "https://www.tripcheck.com/roadcams/cams/HayesvilleInterch-S_pid651.jpg"
+  },
+  {
+   "id": "world-or-359",
+   "name": "I-5 Salem at Kuebler Blvd",
+   "lat": 44.89029,
+   "lon": -122.99555,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5atKueblerRdSouthSalem_pid1496.jpg"
+  },
+  {
+   "id": "world-or-792",
+   "name": "I-5 Salem at OR22",
+   "lat": 44.91536,
+   "lon": -122.98886,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at ORE22_pid3641.JPG"
+  },
+  {
+   "id": "world-or-309",
+   "name": "I-5 Washington - Vancouver  at Main Street",
+   "lat": 45.65962,
+   "lon": -122.66588,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5_Main_pid770.jpg"
+  },
+  {
+   "id": "world-or-303",
+   "name": "I-5 Washington - Vancouver at 134th",
+   "lat": 45.71831,
+   "lon": -122.65543,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5_134th_pid762.jpg"
+  },
+  {
+   "id": "world-or-306",
+   "name": "I-5 Washington - Vancouver at 29th",
+   "lat": 45.64217,
+   "lon": -122.66222,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5_29th_pid767.jpg"
+  },
+  {
+   "id": "world-or-307",
+   "name": "I-5 Washington - Vancouver at 78th",
+   "lat": 45.67667,
+   "lon": -122.66481,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5_78th_pid768.jpg"
+  },
+  {
+   "id": "world-or-308",
+   "name": "I-5 Washington - Vancouver at 99th",
+   "lat": 45.69317,
+   "lon": -122.66187,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5_99st_pid769.jpg"
+  },
+  {
+   "id": "world-or-310",
+   "name": "I-5 Washington - Vancouver at Mill Plain",
+   "lat": 45.63152,
+   "lon": -122.66535,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5_Millplain_pid771.jpg"
+  },
+  {
+   "id": "world-or-311",
+   "name": "I-5 Washington - Vancouver at SR-14",
+   "lat": 45.62452,
+   "lon": -122.67057,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5_SR14_pid772.jpg"
+  },
+  {
+   "id": "world-or-321",
+   "name": "I-5 at Arndt Rd",
+   "lat": 45.26025,
+   "lon": -122.78641,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5atArndtRd_pid798.jpg"
+  },
+  {
+   "id": "world-or-389",
+   "name": "I-5 at Ashland -  North Mountain Ave",
+   "lat": 42.21103,
+   "lon": -122.70034,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5atN.MountainAve_pid1637.jpg"
+  },
+  {
+   "id": "world-or-491",
+   "name": "I-5 at Barton Rd",
+   "lat": 42.76678,
+   "lon": -123.331,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Barton Rd_pid2392.JPG"
+  },
+  {
+   "id": "world-or-727",
+   "name": "I-5 at Battlecreek Rd",
+   "lat": 44.86856,
+   "lon": -123.00375,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Battlecreek Rd SB_pid3379.JPG"
+  },
+  {
+   "id": "world-or-113",
+   "name": "I-5 at Brier Place",
+   "lat": 45.46944,
+   "lon": -122.68012,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5brier_pid551.jpg"
+  },
+  {
+   "id": "world-or-1181",
+   "name": "I-5 at Broadway",
+   "lat": 45.53686,
+   "lon": -122.66814,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Broadway N_pid4737.jpg"
+  },
+  {
+   "id": "world-or-403",
+   "name": "I-5 at CA Border (Siskiyou)",
+   "lat": 42.00549,
+   "lon": -122.61518,
+   "url": "https://www.tripcheck.com/roadcams/cams/Siskiyou I-5 SB at MP.2_pid1685.JPG"
+  },
+  {
+   "id": "world-or-404",
+   "name": "I-5 at CA Border (Siskiyou)",
+   "lat": 42.00549,
+   "lon": -122.61518,
+   "url": "https://www.tripcheck.com/roadcams/cams/Siskiyou I-5 NB at MP.2_pid1688.JPG"
+  },
+  {
+   "id": "world-or-590",
+   "name": "I-5 at Canyon Mt",
+   "lat": 42.82689,
+   "lon": -123.26019,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Canyon Mt SB_pid2824.JPG"
+  },
+  {
+   "id": "world-or-588",
+   "name": "I-5 at Canyon Mt\r\n",
+   "lat": 42.82689,
+   "lon": -123.26019,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Canyon Mt NB_pid2816.JPG"
+  },
+  {
+   "id": "world-or-111",
+   "name": "I-5 at Capitol",
+   "lat": 45.4538,
+   "lon": -122.71666,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5capitol_pid556.jpg"
+  },
+  {
+   "id": "world-or-245",
+   "name": "I-5 at Carman Drive",
+   "lat": 45.40815,
+   "lon": -122.74318,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5carman_pid557.jpg"
+  },
+  {
+   "id": "world-or-1234",
+   "name": "I-5 at Chadwick Ln",
+   "lat": 42.98627,
+   "lon": -123.33081,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Chadwick Ln NB_pid4840.jpg"
+  },
+  {
+   "id": "world-or-1029",
+   "name": "I-5 at Coburg NB",
+   "lat": 44.17144,
+   "lon": -123.06076,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Coburg NB_pid4439.jpg"
+  },
+  {
+   "id": "world-or-1028",
+   "name": "I-5 at Coburg SB",
+   "lat": 44.17144,
+   "lon": -123.06076,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Coburg SB_pid4437.jpg"
+  },
+  {
+   "id": "world-or-130",
+   "name": "I-5 at Columbia",
+   "lat": 45.58639,
+   "lon": -122.68044,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5columbia_pid558.jpg"
+  },
+  {
+   "id": "world-or-1421",
+   "name": "I-5 at Commercial St",
+   "lat": 44.85577,
+   "lon": -123.01253,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Commercial St SB_pid5213.jpg"
+  },
+  {
+   "id": "world-or-490",
+   "name": "I-5 at Cottage Grove - 2 miles south",
+   "lat": 43.75225,
+   "lon": -123.14477,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Cottage Grove 2mi South_pid2388.JPG"
+  },
+  {
+   "id": "world-or-555",
+   "name": "I-5 at Cottage Grove - 2 miles south",
+   "lat": 43.75225,
+   "lon": -123.14477,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Cottage Grove 2mi South_pid2680.JPG"
+  },
+  {
+   "id": "world-or-519",
+   "name": "I-5 at Crowson Rd - Siskiyou Chain Up Area",
+   "lat": 42.15781,
+   "lon": -122.64759,
+   "url": "https://www.tripcheck.com/roadcams/cams/Siskiyou Chain Up Area N_pid2515.JPG"
+  },
+  {
+   "id": "world-or-1174",
+   "name": "I-5 at Crowson Rd - Siskiyou Chain Up Area",
+   "lat": 42.17246,
+   "lon": -122.65788,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Crowson Rd S_pid4726.jpg"
+  },
+  {
+   "id": "world-or-663",
+   "name": "I-5 at Del Rio Rd.",
+   "lat": 43.29019,
+   "lon": -123.35649,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Del Rio Rd NB_pid3117.JPG"
+  },
+  {
+   "id": "world-or-664",
+   "name": "I-5 at Del Rio Rd.",
+   "lat": 43.29019,
+   "lon": -123.35649,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Del Rio Rd. SB_pid3121.JPG"
+  },
+  {
+   "id": "world-or-1417",
+   "name": "I-5 at Delaney Rd",
+   "lat": 44.84252,
+   "lon": -123.00826,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 NB at Delaney Rd_pid5205.jpg"
+  },
+  {
+   "id": "world-or-1408",
+   "name": "I-5 at Dever Conner",
+   "lat": 44.72986,
+   "lon": -123.05319,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Hoefer Dr South_pid5189.jpg"
+  },
+  {
+   "id": "world-or-1409",
+   "name": "I-5 at Dever Conner",
+   "lat": 44.72986,
+   "lon": -123.05319,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Hoefer Dr North_pid5191.jpg"
+  },
+  {
+   "id": "world-or-612",
+   "name": "I-5 at East Pine",
+   "lat": 42.37888,
+   "lon": -122.90408,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at East Pine_pid2916.JPG"
+  },
+  {
+   "id": "world-or-1123",
+   "name": "I-5 at Egge Rd",
+   "lat": 44.11776,
+   "lon": -123.04734,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Egge Rd S_pid4626.jpg"
+  },
+  {
+   "id": "world-or-1124",
+   "name": "I-5 at Egge Rd",
+   "lat": 44.11776,
+   "lon": -123.04734,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Egge Rd N_pid4628.jpg"
+  },
+  {
+   "id": "world-or-141",
+   "name": "I-5 at Elligsen Rd.",
+   "lat": 45.33631,
+   "lon": -122.76975,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5elligs_pid559.jpg"
+  },
+  {
+   "id": "world-or-460",
+   "name": "I-5 at Exit 162",
+   "lat": 43.70762,
+   "lon": -123.21911,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Exit 162 NB_pid2265.JPG"
+  },
+  {
+   "id": "world-or-461",
+   "name": "I-5 at Exit 162",
+   "lat": 43.70762,
+   "lon": -123.21911,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Exit 162 SB_pid2270.JPG"
+  },
+  {
+   "id": "world-or-179",
+   "name": "I-5 at Exit 6 Near Siskiyou Summit",
+   "lat": 42.07246,
+   "lon": -122.60612,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5atExit6_pid625.jpg"
+  },
+  {
+   "id": "world-or-126",
+   "name": "I-5 at Fremont",
+   "lat": 45.54723,
+   "lon": -122.67882,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5fremont_pid560.jpg"
+  },
+  {
+   "id": "world-or-769",
+   "name": "I-5 at Garfield",
+   "lat": 42.31169,
+   "lon": -122.85008,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Garfield_pid3549.JPG"
+  },
+  {
+   "id": "world-or-127",
+   "name": "I-5 at Going",
+   "lat": 45.55775,
+   "lon": -122.67896,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5going_pid561.jpg"
+  },
+  {
+   "id": "world-or-1235",
+   "name": "I-5 at Grant Smith Rd",
+   "lat": 43.14753,
+   "lon": -123.36462,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Grant Smith Rd_pid4842.jpg"
+  },
+  {
+   "id": "world-or-1033",
+   "name": "I-5 at Grants Pass",
+   "lat": 42.43777,
+   "lon": -123.29001,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Grants Pass MP 55_pid4447.jpg"
+  },
+  {
+   "id": "world-or-1063",
+   "name": "I-5 at Grants Pass Exit MP58",
+   "lat": 42.4648,
+   "lon": -123.32359,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Grants Pass Exit MP58 SB_pid4507.jpg"
+  },
+  {
+   "id": "world-or-1064",
+   "name": "I-5 at Grants Pass Exit MP58",
+   "lat": 42.4648,
+   "lon": -123.32359,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Grants Pass Exit MP58 NB_pid4509.jpg"
+  },
+  {
+   "id": "world-or-109",
+   "name": "I-5 at Haines",
+   "lat": 45.43709,
+   "lon": -122.74455,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5haines_pid562.jpg"
+  },
+  {
+   "id": "world-or-476",
+   "name": "I-5 at Hugo",
+   "lat": 42.53673,
+   "lon": -123.36976,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Hugo NB_pid2340.JPG"
+  },
+  {
+   "id": "world-or-477",
+   "name": "I-5 at Hugo",
+   "lat": 42.53673,
+   "lon": -123.36976,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Hugo SB_pid2344.JPG"
+  },
+  {
+   "id": "world-or-387",
+   "name": "I-5 at I-105",
+   "lat": 44.06378,
+   "lon": -123.04974,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 SB at I-105_pid1612.jpg"
+  },
+  {
+   "id": "world-or-139",
+   "name": "I-5 at I-205",
+   "lat": 45.36809,
+   "lon": -122.75896,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5i205_pid563.jpg"
+  },
+  {
+   "id": "world-or-116",
+   "name": "I-5 at I-405 - Naito Parkway",
+   "lat": 45.5017,
+   "lon": -122.67338,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5at405_pid549.jpg"
+  },
+  {
+   "id": "world-or-1147",
+   "name": "I-5 at Interstate Bridge NB (Midspan)",
+   "lat": 45.61789,
+   "lon": -122.67505,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 Bridge NB Mid_pid4674.jpg"
+  },
+  {
+   "id": "world-or-1145",
+   "name": "I-5 at Interstate Bridge NB (South End)",
+   "lat": 45.6128,
+   "lon": -122.6782,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 Bridge NB S.End_pid4670.jpg"
+  },
+  {
+   "id": "world-or-1148",
+   "name": "I-5 at Interstate Bridge SB (North End)",
+   "lat": 45.6202,
+   "lon": -122.67417,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 Bridge SB North_pid4676.jpg"
+  },
+  {
+   "id": "world-or-1146",
+   "name": "I-5 at Interstate Bridge SB (South End)",
+   "lat": 45.61396,
+   "lon": -122.67783,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 Bridge SB S.End_pid4672.jpg"
+  },
+  {
+   "id": "world-or-1214",
+   "name": "I-5 at Iowa",
+   "lat": 45.48323,
+   "lon": -122.67886,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Iowa VMS_pid4801.jpg"
+  },
+  {
+   "id": "world-or-1176",
+   "name": "I-5 at Kerby",
+   "lat": 45.54396,
+   "lon": -122.67537,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Kerby_pid4730.jpg"
+  },
+  {
+   "id": "world-or-333",
+   "name": "I-5 at Lake Creek - South of ORE228",
+   "lat": 44.35911,
+   "lon": -123.06086,
+   "url": "https://www.tripcheck.com/roadcams/cams/LakeCreek_pid1355.JPG"
+  },
+  {
+   "id": "world-or-129",
+   "name": "I-5 at Lombard",
+   "lat": 45.57877,
+   "lon": -122.67886,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5lombard_pid565.jpg"
+  },
+  {
+   "id": "world-or-138",
+   "name": "I-5 at Lower Boones Road",
+   "lat": 45.39657,
+   "lon": -122.74682,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5lboon_pid564.jpg"
+  },
+  {
+   "id": "world-or-115",
+   "name": "I-5 at Macadam",
+   "lat": 45.49423,
+   "lon": -122.6733,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5macadam_pid566.jpg"
+  },
+  {
+   "id": "world-or-131",
+   "name": "I-5 at Marine Drive",
+   "lat": 45.60408,
+   "lon": -122.68304,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5marine_pid567.jpg"
+  },
+  {
+   "id": "world-or-1216",
+   "name": "I-5 at Marquam Bridge (Lower Deck Mid Span)",
+   "lat": 45.50799,
+   "lon": -122.66917,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Marquam Bridge (Upper Deck West)_pid4805.jpg"
+  },
+  {
+   "id": "world-or-1185",
+   "name": "I-5 at Marquam Bridge (Upper Deck East)",
+   "lat": 45.5092,
+   "lon": -122.66726,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Marquam Bridge (Upper Deck East)_pid4744.jpg"
+  },
+  {
+   "id": "world-or-1215",
+   "name": "I-5 at Marquam Bridge (Upper Deck West) ",
+   "lat": 45.50766,
+   "lon": -122.66985,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Marquam Bridge (Upper Deck West)_pid4803.jpg"
+  },
+  {
+   "id": "world-or-900",
+   "name": "I-5 at Martin Creek",
+   "lat": 43.75657,
+   "lon": -123.09645,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Martin CreekN_pid4077.jpg"
+  },
+  {
+   "id": "world-or-526",
+   "name": "I-5 at Medford - 12th St.",
+   "lat": 42.32328,
+   "lon": -122.86574,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 Medford Barnett Rd N_pid2543.JPG"
+  },
+  {
+   "id": "world-or-524",
+   "name": "I-5 at Medford - Barnett Rd.",
+   "lat": 42.316,
+   "lon": -122.85513,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 Medford Barnett Rd_pid2535.JPG"
+  },
+  {
+   "id": "world-or-787",
+   "name": "I-5 at Medford Viaduct",
+   "lat": 42.33142,
+   "lon": -122.87054,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Medford Viaduct_pid3621.JPG"
+  },
+  {
+   "id": "world-or-114",
+   "name": "I-5 at Miles",
+   "lat": 45.47135,
+   "lon": -122.67723,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5miles_pid568.jpg"
+  },
+  {
+   "id": "world-or-614",
+   "name": "I-5 at Mill Creek",
+   "lat": 44.8964,
+   "lon": -122.9861,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Mill Creek_pid2924.JPG"
+  },
+  {
+   "id": "world-or-117",
+   "name": "I-5 at Morrison Bridge",
+   "lat": 45.52099,
+   "lon": -122.66586,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5morrison_pid569.jpg"
+  },
+  {
+   "id": "world-or-426",
+   "name": "I-5 at Myrtle Creek",
+   "lat": 43.02425,
+   "lon": -123.29748,
+   "url": "https://www.tripcheck.com/roadcams/cams/MyrtleCreekN_pid1814.JPG"
+  },
+  {
+   "id": "world-or-427",
+   "name": "I-5 at Myrtle Creek",
+   "lat": 43.02425,
+   "lon": -123.29748,
+   "url": "https://www.tripcheck.com/roadcams/cams/MyrtleCreekS_pid1819.JPG"
+  },
+  {
+   "id": "world-or-1113",
+   "name": "I-5 at Myrtle Creek",
+   "lat": 43.02619,
+   "lon": -123.29968,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Myrtle Creek NB_pid4606.jpg"
+  },
+  {
+   "id": "world-or-1116",
+   "name": "I-5 at Myrtle Creek",
+   "lat": 43.02214,
+   "lon": -123.29913,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Myrtle Creek NB2_pid4612.jpg"
+  },
+  {
+   "id": "world-or-1415",
+   "name": "I-5 at N Jefferson",
+   "lat": 44.79883,
+   "lon": -123.03264,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 SB at N Jefferson_pid5201.jpg"
+  },
+  {
+   "id": "world-or-1416",
+   "name": "I-5 at N Jefferson",
+   "lat": 44.79883,
+   "lon": -123.03264,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 NB at N Jefferson_pid5203.jpg"
+  },
+  {
+   "id": "world-or-726",
+   "name": "I-5 at N. Phoenix Rd. (Fern Valley)",
+   "lat": 42.28123,
+   "lon": -122.81531,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at N. Phoenix Rd. (Fern Valley)_pid3375.JPG"
+  },
+  {
+   "id": "world-or-364",
+   "name": "I-5 at Near ORE 225 McVay Hwy",
+   "lat": 44.02854,
+   "lon": -123.02985,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5SouthEugene_pid1507.jpg"
+  },
+  {
+   "id": "world-or-356",
+   "name": "I-5 at North Albany",
+   "lat": 44.68103,
+   "lon": -123.05409,
+   "url": "https://www.tripcheck.com/roadcams/cams/NorthAlbany_pid1489.jpg"
+  },
+  {
+   "id": "world-or-770",
+   "name": "I-5 at North Medford Interchange",
+   "lat": 42.35024,
+   "lon": -122.87698,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at North Medford Interchange_pid3553.JPG"
+  },
+  {
+   "id": "world-or-140",
+   "name": "I-5 at Norwood",
+   "lat": 45.35355,
+   "lon": -122.76467,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5norwoo_pid570.jpg"
+  },
+  {
+   "id": "world-or-230",
+   "name": "I-5 at Nyberg",
+   "lat": 45.38287,
+   "lon": -122.75188,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5nyberg_pid571.jpg"
+  },
+  {
+   "id": "world-or-229",
+   "name": "I-5 at OR217",
+   "lat": 45.42083,
+   "lon": -122.7462,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5217_pid548.jpg"
+  },
+  {
+   "id": "world-or-857",
+   "name": "I-5 at OR34",
+   "lat": 44.55614,
+   "lon": -123.06104,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at ORE34 NB_pid3903.jpg"
+  },
+  {
+   "id": "world-or-432",
+   "name": "I-5 at OR569 Beltline",
+   "lat": 44.08392,
+   "lon": -123.04486,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 NB at Beltline_pid1872.JPG"
+  },
+  {
+   "id": "world-or-577",
+   "name": "I-5 at OR569 Beltline",
+   "lat": 44.08394,
+   "lon": -123.04874,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 SB at Beltline_pid2774.JPG"
+  },
+  {
+   "id": "world-or-110",
+   "name": "I-5 at ORE99W - Barbur Blvd.",
+   "lat": 45.44359,
+   "lon": -122.74062,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5at99w_pid550.jpg"
+  },
+  {
+   "id": "world-or-1420",
+   "name": "I-5 at Perkins",
+   "lat": 45.03013,
+   "lon": -122.98364,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 SB at Perkins_pid5211.jpg"
+  },
+  {
+   "id": "world-or-320",
+   "name": "I-5 at Perkins Road",
+   "lat": 45.0275,
+   "lon": -122.9842,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5atPerkinsRd_pid797.jpg"
+  },
+  {
+   "id": "world-or-543",
+   "name": "I-5 at Phoenix",
+   "lat": 42.29221,
+   "lon": -122.8268,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Phoenix N_pid2623.JPG"
+  },
+  {
+   "id": "world-or-542",
+   "name": "I-5 at Phoenix",
+   "lat": 42.2925,
+   "lon": -122.82729,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Phoenix S_pid2627.JPG"
+  },
+  {
+   "id": "world-or-585",
+   "name": "I-5 at Rice Hill",
+   "lat": 43.52648,
+   "lon": -123.30975,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Rice Hill SB_pid2808.JPG"
+  },
+  {
+   "id": "world-or-589",
+   "name": "I-5 at Rice Hill",
+   "lat": 43.52648,
+   "lon": -123.30975,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Rice Hill NB_pid2820.JPG"
+  },
+  {
+   "id": "world-or-881",
+   "name": "I-5 at Roberts Mountain",
+   "lat": 43.11135,
+   "lon": -123.35445,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Roberts Mountain N_pid3999.JPG"
+  },
+  {
+   "id": "world-or-882",
+   "name": "I-5 at Roberts Mountain",
+   "lat": 43.11135,
+   "lon": -123.35445,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Roberts Mountain S_pid4003.JPG"
+  },
+  {
+   "id": "world-or-905",
+   "name": "I-5 at Roberts Mountain",
+   "lat": 43.10496,
+   "lon": -123.36112,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Roberts Mnt N_pid4097.jpg"
+  },
+  {
+   "id": "world-or-906",
+   "name": "I-5 at Roberts Mountain",
+   "lat": 43.10496,
+   "lon": -123.36112,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Roberts Mtn S_pid4101.jpg"
+  },
+  {
+   "id": "world-or-758",
+   "name": "I-5 at Rogue River",
+   "lat": 42.43191,
+   "lon": -123.17028,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Rogue River NB_pid3503.JPG"
+  },
+  {
+   "id": "world-or-759",
+   "name": "I-5 at Rogue River",
+   "lat": 42.43191,
+   "lon": -123.17028,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Rogue River SB_pid3507.JPG"
+  },
+  {
+   "id": "world-or-128",
+   "name": "I-5 at Rosa Parks Way",
+   "lat": 45.5697,
+   "lon": -122.67895,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5portlandblvd_pid572.jpg"
+  },
+  {
+   "id": "world-or-119",
+   "name": "I-5 at Rose Quarter - Southbound Ramp",
+   "lat": 45.53028,
+   "lon": -122.66607,
+   "url": "https://www.tripcheck.com/roadcams/cams/RqI5ramp_pid593.jpg"
+  },
+  {
+   "id": "world-or-124",
+   "name": "I-5 at Rose Quarter - Weidler",
+   "lat": 45.53438,
+   "lon": -122.66655,
+   "url": "https://www.tripcheck.com/roadcams/cams/Rqweidler_pid596.jpg"
+  },
+  {
+   "id": "world-or-123",
+   "name": "I-5 at Rose Quarter - Winning Way",
+   "lat": 45.53307,
+   "lon": -122.66777,
+   "url": "https://www.tripcheck.com/roadcams/cams/Rqwinning_pid597.jpg"
+  },
+  {
+   "id": "world-or-1144",
+   "name": "I-5 at Roseburg",
+   "lat": 43.20084,
+   "lon": -123.35962,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Roseburg MP123_pid4668.jpg"
+  },
+  {
+   "id": "world-or-967",
+   "name": "I-5 at Roseburg - Exit 124",
+   "lat": 43.21096,
+   "lon": -123.35496,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Exit 124 NB_pid4315.jpg"
+  },
+  {
+   "id": "world-or-495",
+   "name": "I-5 at Roseburg - Garden Valley",
+   "lat": 43.22709,
+   "lon": -123.36157,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Roseburg - Garden Valley Exit S_pid2408.JPG"
+  },
+  {
+   "id": "world-or-968",
+   "name": "I-5 at Roseburg - Garden Valley",
+   "lat": 43.22709,
+   "lon": -123.36157,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Garden Valley NB_pid4317.jpg"
+  },
+  {
+   "id": "world-or-285",
+   "name": "I-5 at Roseburg - Milepost 120",
+   "lat": 43.16664,
+   "lon": -123.3656,
+   "url": "https://www.tripcheck.com/roadcams/cams/RoseburgSouthMP120 SB_pid676.JPG"
+  },
+  {
+   "id": "world-or-522",
+   "name": "I-5 at Sexton Summit",
+   "lat": 42.59884,
+   "lon": -123.38441,
+   "url": "https://www.tripcheck.com/roadcams/cams/SextonSummitN_pid2527.JPG"
+  },
+  {
+   "id": "world-or-523",
+   "name": "I-5 at Sexton Summit",
+   "lat": 42.59884,
+   "lon": -123.38441,
+   "url": "https://www.tripcheck.com/roadcams/cams/SextonSummitS_pid2531.JPG"
+  },
+  {
+   "id": "world-or-1418",
+   "name": "I-5 at Silverton Rd",
+   "lat": 44.96751,
+   "lon": -122.9902,
+   "url": "https://www.tripcheck.com/roadcams/cams/I5 NB @ Silverton Rd_pid5207.jpg"
+  },
+  {
+   "id": "world-or-1419",
+   "name": "I-5 at Silverton Rd",
+   "lat": 44.96751,
+   "lon": -122.9902,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 SB at Silverton Rd_pid5209.jpg"
+  },
+  {
+   "id": "world-or-1157",
+   "name": "I-5 at Siskiyou",
+   "lat": 42.05229,
+   "lon": -122.60902,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Siskiyou MP3.68 NB_pid4692.jpg"
+  },
+  {
+   "id": "world-or-1159",
+   "name": "I-5 at Siskiyou",
+   "lat": 42.09242,
+   "lon": -122.60286,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Siskiyou MP6.87 SB_pid4696.jpg"
+  },
+  {
+   "id": "world-or-1160",
+   "name": "I-5 at Siskiyou",
+   "lat": 42.09242,
+   "lon": -122.60286,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Siskiyou MP6.87NB_pid4698.jpg"
+  },
+  {
+   "id": "world-or-1161",
+   "name": "I-5 at Siskiyou",
+   "lat": 42.13114,
+   "lon": -122.63203,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Siskiyou 10N_pid4700.jpg"
+  },
+  {
+   "id": "world-or-1162",
+   "name": "I-5 at Siskiyou",
+   "lat": 42.13114,
+   "lon": -122.63203,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Siskiyou 10S_pid4702.jpg"
+  },
+  {
+   "id": "world-or-399",
+   "name": "I-5 at Siskiyou Exit 1",
+   "lat": 42.01611,
+   "lon": -122.61294,
+   "url": "https://www.tripcheck.com/roadcams/cams/Siskiyou I-5 SB at Exit 1_pid1669.JPG"
+  },
+  {
+   "id": "world-or-402",
+   "name": "I-5 at Siskiyou Exit 1",
+   "lat": 42.01611,
+   "lon": -122.61294,
+   "url": "https://www.tripcheck.com/roadcams/cams/Siskiyou I-5 NB at Exit 1_pid1682.JPG"
+  },
+  {
+   "id": "world-or-1155",
+   "name": "I-5 at Siskiyou Summit",
+   "lat": 42.06332,
+   "lon": -122.60288,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Siskiyou Summit S_pid4690.jpg"
+  },
+  {
+   "id": "world-or-626",
+   "name": "I-5 at South Salem  - Enchanted Way",
+   "lat": 44.8245,
+   "lon": -123.0165,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Enchanted Way_pid2968.JPG"
+  },
+  {
+   "id": "world-or-1142",
+   "name": "I-5 at Stage Road Pass",
+   "lat": 42.73518,
+   "lon": -123.37089,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Stage Road Pass SB_pid4664.jpg"
+  },
+  {
+   "id": "world-or-1143",
+   "name": "I-5 at Stage Road Pass",
+   "lat": 42.73518,
+   "lon": -123.37089,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Stage Road Pass NB_pid4666.jpg"
+  },
+  {
+   "id": "world-or-458",
+   "name": "I-5 at Sutherlin",
+   "lat": 43.3892,
+   "lon": -123.33727,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Sutherlin NB_pid2257.JPG"
+  },
+  {
+   "id": "world-or-459",
+   "name": "I-5 at Sutherlin",
+   "lat": 43.3892,
+   "lon": -123.33727,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Sutherlin SB_pid2261.JPG"
+  },
+  {
+   "id": "world-or-723",
+   "name": "I-5 at Table Rock",
+   "lat": 42.36308,
+   "lon": -122.88565,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Table Rock_pid3359.JPG"
+  },
+  {
+   "id": "world-or-112",
+   "name": "I-5 at Terwilliger",
+   "lat": 45.47015,
+   "lon": -122.68909,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5terwil_pid573.jpg"
+  },
+  {
+   "id": "world-or-838",
+   "name": "I-5 at Terwilliger",
+   "lat": 45.47635,
+   "lon": -122.67896,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Terwilliger_pid3826.JPG"
+  },
+  {
+   "id": "world-or-1088",
+   "name": "I-5 at US20 MP 233.2",
+   "lat": 44.62998,
+   "lon": -123.06256,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at US20 MP 233.2 SB_pid4556.jpg"
+  },
+  {
+   "id": "world-or-1238",
+   "name": "I-5 at Upton Rd",
+   "lat": 42.38952,
+   "lon": -122.91848,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 NB at Upton Rd_pid4848.jpg"
+  },
+  {
+   "id": "world-or-246",
+   "name": "I-5 at Victory",
+   "lat": 45.59644,
+   "lon": -122.68373,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5Victory_pid574.jpg"
+  },
+  {
+   "id": "world-or-541",
+   "name": "I-5 at Willamette River Bridge",
+   "lat": 44.03871,
+   "lon": -123.04791,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Willamette River Bridge_pid2619.JPG"
+  },
+  {
+   "id": "world-or-1378",
+   "name": "I-5 at Willamette River Bridge",
+   "lat": 44.03862,
+   "lon": -123.04802,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Willamette River Bridge SB_pid5128.jpg"
+  },
+  {
+   "id": "world-or-142",
+   "name": "I-5 at Wilsonville Rd.",
+   "lat": 45.30315,
+   "lon": -122.76901,
+   "url": "https://www.tripcheck.com/roadcams/cams/i5wilson_pid575.jpg"
+  },
+  {
+   "id": "world-or-634",
+   "name": "I-5 at Woodburn",
+   "lat": 45.15138,
+   "lon": -122.87967,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-5 at Woodburn_pid3001.JPG"
+  },
+  {
+   "id": "world-or-989",
+   "name": "I-82 Washington at Plymouth Port of Entry",
+   "lat": 45.94719,
+   "lon": -119.33623,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-82 at Plymouth Port of Entry_pid4359.jpg"
+  },
+  {
+   "id": "world-or-473",
+   "name": "I-82 at I-84 - Westland Rd.",
+   "lat": 45.8008,
+   "lon": -119.3859,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-82 at I-84_pid2321.JPG"
+  },
+  {
+   "id": "world-or-1132",
+   "name": "I-82 at Umatilla",
+   "lat": 45.92285,
+   "lon": -119.3242,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-82 at Umatilla NB_pid4644.jpg"
+  },
+  {
+   "id": "world-or-1133",
+   "name": "I-82 at Umatilla",
+   "lat": 45.92285,
+   "lon": -119.3242,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-82 at Umatilla SB_pid4646.jpg"
+  },
+  {
+   "id": "world-or-1026",
+   "name": "I-84 Boardman at Bombing Range Rd EB",
+   "lat": 45.83362,
+   "lon": -119.62318,
+   "url": "https://www.tripcheck.com/roadcams/cams/I84 Bombing Range Rd EB_pid4433.jpg"
+  },
+  {
+   "id": "world-or-537",
+   "name": "I-84 Boardman at Bombing Range Rd WB",
+   "lat": 45.83362,
+   "lon": -119.62318,
+   "url": "https://www.tripcheck.com/roadcams/cams/I84 Bombing Range Rd_pid2600.JPG"
+  },
+  {
+   "id": "world-or-154",
+   "name": "I-84 at 102nd",
+   "lat": 45.54448,
+   "lon": -122.55889,
+   "url": "https://www.tripcheck.com/roadcams/cams/i84102nd_pid576.jpg"
+  },
+  {
+   "id": "world-or-104",
+   "name": "I-84 at 105th",
+   "lat": 45.54766,
+   "lon": -122.55519,
+   "url": "https://www.tripcheck.com/roadcams/cams/i84105th_pid577.jpg"
+  },
+  {
+   "id": "world-or-1099",
+   "name": "I-84 at 122nd WB",
+   "lat": 45.54689,
+   "lon": -122.53821,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at 122nd WB_pid4578.jpg"
+  },
+  {
+   "id": "world-or-375",
+   "name": "I-84 at 148th",
+   "lat": 45.54242,
+   "lon": -122.50928,
+   "url": "https://www.tripcheck.com/roadcams/cams/i84@148th_pid1579.jpg"
+  },
+  {
+   "id": "world-or-1208",
+   "name": "I-84 at 162nd",
+   "lat": 45.54217,
+   "lon": -122.49509,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 EB at 162nd_pid4789.jpg"
+  },
+  {
+   "id": "world-or-376",
+   "name": "I-84 at 181st",
+   "lat": 45.54129,
+   "lon": -122.47686,
+   "url": "https://www.tripcheck.com/roadcams/cams/i84@181st_pid1580.jpg"
+  },
+  {
+   "id": "world-or-378",
+   "name": "I-84 at 223rd",
+   "lat": 45.54189,
+   "lon": -122.43399,
+   "url": "https://www.tripcheck.com/roadcams/cams/i84@223rd_pid1582.jpg"
+  },
+  {
+   "id": "world-or-1207",
+   "name": "I-84 at 238th Dr",
+   "lat": 45.53952,
+   "lon": -122.41853,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at 238th Dr_pid4787.jpg"
+  },
+  {
+   "id": "world-or-379",
+   "name": "I-84 at 257th",
+   "lat": 45.54487,
+   "lon": -122.39041,
+   "url": "https://www.tripcheck.com/roadcams/cams/i84@257th_pid1583.JPG"
+  },
+  {
+   "id": "world-or-146",
+   "name": "I-84 at 28th",
+   "lat": 45.53036,
+   "lon": -122.63511,
+   "url": "https://www.tripcheck.com/roadcams/cams/i8428th_pid578.jpg"
+  },
+  {
+   "id": "world-or-147",
+   "name": "I-84 at 37th",
+   "lat": 45.53392,
+   "lon": -122.62568,
+   "url": "https://www.tripcheck.com/roadcams/cams/i8437th_pid579.jpg"
+  },
+  {
+   "id": "world-or-148",
+   "name": "I-84 at 53rd",
+   "lat": 45.52723,
+   "lon": -122.60881,
+   "url": "https://www.tripcheck.com/roadcams/cams/i8453rd_pid580.jpg"
+  },
+  {
+   "id": "world-or-1183",
+   "name": "I-84 at 67th",
+   "lat": 45.53367,
+   "lon": -122.59443,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at 67th W_pid4740.jpg"
+  },
+  {
+   "id": "world-or-150",
+   "name": "I-84 at 82nd",
+   "lat": 45.53289,
+   "lon": -122.57891,
+   "url": "https://www.tripcheck.com/roadcams/cams/i8482nd_pid582.jpg"
+  },
+  {
+   "id": "world-or-1106",
+   "name": "I-84 at Alder Creek Rd",
+   "lat": 44.68314,
+   "lon": -117.65963,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Alder CreekW_pid4592.jpg"
+  },
+  {
+   "id": "world-or-1107",
+   "name": "I-84 at Alder Creek Rd",
+   "lat": 44.68314,
+   "lon": -117.65963,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Alder CreekE_pid4594.jpg"
+  },
+  {
+   "id": "world-or-241",
+   "name": "I-84 at Arlington",
+   "lat": 45.71963,
+   "lon": -120.20511,
+   "url": "https://www.tripcheck.com/roadcams/cams/Arlington_pid600.jpg"
+  },
+  {
+   "id": "world-or-796",
+   "name": "I-84 at Baker Valley Rest Area",
+   "lat": 44.92243,
+   "lon": -117.82422,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Baker Valley W_pid3656.jpg"
+  },
+  {
+   "id": "world-or-728",
+   "name": "I-84 at Barnhart Rd",
+   "lat": 45.69109,
+   "lon": -118.93364,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Barnhart EB_pid3385.JPG"
+  },
+  {
+   "id": "world-or-982",
+   "name": "I-84 at Brewery Grade EB",
+   "lat": 45.59929,
+   "lon": -121.16899,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Brewery Grade EB_pid4345.jpg"
+  },
+  {
+   "id": "world-or-983",
+   "name": "I-84 at Brewery Grade WB",
+   "lat": 45.59929,
+   "lon": -121.16899,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Brewery Grade WB_pid4347.jpg"
+  },
+  {
+   "id": "world-or-1057",
+   "name": "I-84 at Cabbage Hill",
+   "lat": 45.59194,
+   "lon": -118.64443,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Cabbage Hill MP220.59 WB_pid4495.jpg"
+  },
+  {
+   "id": "world-or-1058",
+   "name": "I-84 at Cabbage Hill",
+   "lat": 45.59194,
+   "lon": -118.64443,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Cabbage Hill MP220.59 EB_pid4497.jpg"
+  },
+  {
+   "id": "world-or-208",
+   "name": "I-84 at Cabbage Hill - Deadman Pass",
+   "lat": 45.60035,
+   "lon": -118.50341,
+   "url": "https://www.tripcheck.com/roadcams/cams/DeadmanP-CabbageHill_pid623.jpg"
+  },
+  {
+   "id": "world-or-1055",
+   "name": "I-84 at Cabbage Hill MP220.83",
+   "lat": 45.59542,
+   "lon": -118.61732,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Cabbage Hill MP220.83 WB_pid4491.jpg"
+  },
+  {
+   "id": "world-or-1056",
+   "name": "I-84 at Cabbage Hill MP220.83",
+   "lat": 45.59542,
+   "lon": -118.61732,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Cabbage Hill MP220.83 EB_pid4493.jpg"
+  },
+  {
+   "id": "world-or-1053",
+   "name": "I-84 at Cabbage Hill MP221.45",
+   "lat": 45.59109,
+   "lon": -118.61096,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Cabbage Hill MP221.45 WB_pid4487.jpg"
+  },
+  {
+   "id": "world-or-1054",
+   "name": "I-84 at Cabbage Hill MP221.45",
+   "lat": 45.59109,
+   "lon": -118.61096,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Cabbage Hill MP221.45 EB_pid4489.jpg"
+  },
+  {
+   "id": "world-or-1051",
+   "name": "I-84 at Cabbage Hill MP222.35",
+   "lat": 45.58333,
+   "lon": -118.62233,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Cabbage Hill MP222.35 WB_pid4483.jpg"
+  },
+  {
+   "id": "world-or-1052",
+   "name": "I-84 at Cabbage Hill MP222.35",
+   "lat": 45.58333,
+   "lon": -118.62233,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Cabbage Hill MP222.35 EB_pid4485.jpg"
+  },
+  {
+   "id": "world-or-1049",
+   "name": "I-84 at Cabbage Hill MP223.52",
+   "lat": 45.58569,
+   "lon": -118.59933,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Cabbage Hill MP223.52 WB_pid4479.jpg"
+  },
+  {
+   "id": "world-or-1050",
+   "name": "I-84 at Cabbage Hill MP223.52",
+   "lat": 45.58569,
+   "lon": -118.59933,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Cabbage Hill MP223.52 EB_pid4481.jpg"
+  },
+  {
+   "id": "world-or-205",
+   "name": "I-84 at Cascade Locks",
+   "lat": 45.66931,
+   "lon": -121.88484,
+   "url": "https://www.tripcheck.com/roadcams/cams/CascadeLocksWB_pid620.jpg"
+  },
+  {
+   "id": "world-or-572",
+   "name": "I-84 at Celilo",
+   "lat": 45.64343,
+   "lon": -120.979,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Celilo_pid2748.JPG"
+  },
+  {
+   "id": "world-or-474",
+   "name": "I-84 at Clover Creek",
+   "lat": 45.11459,
+   "lon": -117.95979,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Clover Creek EB_pid2325.JPG"
+  },
+  {
+   "id": "world-or-1043",
+   "name": "I-84 at Deadman Pass",
+   "lat": 45.59977,
+   "lon": -118.50186,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at DeadmanPassW_pid4467.jpg"
+  },
+  {
+   "id": "world-or-1044",
+   "name": "I-84 at Deadman Pass",
+   "lat": 45.59977,
+   "lon": -118.50186,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at DeadmanPassE_pid4469.jpg"
+  },
+  {
+   "id": "world-or-844",
+   "name": "I-84 at Echo",
+   "lat": 45.75381,
+   "lon": -119.15255,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Echo WB_pid3850.jpg"
+  },
+  {
+   "id": "world-or-845",
+   "name": "I-84 at Echo",
+   "lat": 45.75381,
+   "lon": -119.15255,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Echo EB_pid3854.jpg"
+  },
+  {
+   "id": "world-or-377",
+   "name": "I-84 at Fairview",
+   "lat": 45.53891,
+   "lon": -122.44903,
+   "url": "https://www.tripcheck.com/roadcams/cams/i84@207th_pid1581.jpg"
+  },
+  {
+   "id": "world-or-803",
+   "name": "I-84 at Farewell Bend",
+   "lat": 44.30163,
+   "lon": -117.2384,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Farewell Bend EB_pid3686.JPG"
+  },
+  {
+   "id": "world-or-804",
+   "name": "I-84 at Farewell Bend",
+   "lat": 44.30163,
+   "lon": -117.2384,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Farewell Bend WB_pid3690.JPG"
+  },
+  {
+   "id": "world-or-1153",
+   "name": "I-84 at Farewell Bend",
+   "lat": 44.28628,
+   "lon": -117.21718,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Farewell Bend 353 E_pid4686.jpg"
+  },
+  {
+   "id": "world-or-1154",
+   "name": "I-84 at Farewell Bend",
+   "lat": 44.28628,
+   "lon": -117.21718,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Farewell Bend 353 W_pid4688.jpg"
+  },
+  {
+   "id": "world-or-797",
+   "name": "I-84 at Gekeler",
+   "lat": 45.31147,
+   "lon": -118.05243,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Gekeler E_pid3659.jpg"
+  },
+  {
+   "id": "world-or-152",
+   "name": "I-84 at Halsey (Lower)",
+   "lat": 45.53213,
+   "lon": -122.5659,
+   "url": "https://www.tripcheck.com/roadcams/cams/i84halseyl_pid585.jpg"
+  },
+  {
+   "id": "world-or-429",
+   "name": "I-84 at Hood River Exit 64 A",
+   "lat": 45.71061,
+   "lon": -121.50208,
+   "url": "https://www.tripcheck.com/roadcams/cams/Hood River Exit 64a_pid1863.JPG"
+  },
+  {
+   "id": "world-or-153",
+   "name": "I-84 at I-205",
+   "lat": 45.53111,
+   "lon": -122.5658,
+   "url": "https://www.tripcheck.com/roadcams/cams/i84at205_pid583.jpg"
+  },
+  {
+   "id": "world-or-1065",
+   "name": "I-84 at Ladd Creek",
+   "lat": 45.21363,
+   "lon": -118.02594,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at LaddCrk270E_pid4511.jpg"
+  },
+  {
+   "id": "world-or-1066",
+   "name": "I-84 at Ladd Creek",
+   "lat": 45.21363,
+   "lon": -118.02594,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at LaddCrk270W_pid4513.jpg"
+  },
+  {
+   "id": "world-or-765",
+   "name": "I-84 at Ladd Creek Summit",
+   "lat": 45.18917,
+   "lon": -117.99389,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Ladd Creek Summit_pid3531.JPG"
+  },
+  {
+   "id": "world-or-240",
+   "name": "I-84 at LePage Park -  John Day River",
+   "lat": 45.72919,
+   "lon": -120.65276,
+   "url": "https://www.tripcheck.com/roadcams/cams/LePagePark-JohnDay_pid632.jpg"
+  },
+  {
+   "id": "world-or-145",
+   "name": "I-84 at Lloyd Blvd",
+   "lat": 45.52976,
+   "lon": -122.64923,
+   "url": "https://www.tripcheck.com/roadcams/cams/i84lloyd_pid587.jpg"
+  },
+  {
+   "id": "world-or-242",
+   "name": "I-84 at Lorenzen Road",
+   "lat": 45.71822,
+   "lon": -119.01476,
+   "url": "https://www.tripcheck.com/roadcams/cams/LorenzenRoad_pid635.jpg"
+  },
+  {
+   "id": "world-or-790",
+   "name": "I-84 at MP 267",
+   "lat": 45.25952,
+   "lon": -118.02323,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at MP 267_pid3633.JPG"
+  },
+  {
+   "id": "world-or-990",
+   "name": "I-84 at MP309",
+   "lat": 44.72282,
+   "lon": -117.77275,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at MP309_pid4361.jpg"
+  },
+  {
+   "id": "world-or-1206",
+   "name": "I-84 at Marine Dr",
+   "lat": 45.54446,
+   "lon": -122.40131,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Marine Dr_pid4785.jpg"
+  },
+  {
+   "id": "world-or-1041",
+   "name": "I-84 at Meacham",
+   "lat": 45.51322,
+   "lon": -118.43253,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Meacham WB MP237.10_pid4463.jpg"
+  },
+  {
+   "id": "world-or-1042",
+   "name": "I-84 at Meacham",
+   "lat": 45.51322,
+   "lon": -118.43253,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Meacham EB MP237.10_pid4465.jpg"
+  },
+  {
+   "id": "world-or-1037",
+   "name": "I-84 at Meacham EB",
+   "lat": 45.47922,
+   "lon": -118.40119,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Meacham EB_pid4455.jpg"
+  },
+  {
+   "id": "world-or-1036",
+   "name": "I-84 at Meacham WB",
+   "lat": 45.47922,
+   "lon": -118.40119,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Meacham WB_pid4453.jpg"
+  },
+  {
+   "id": "world-or-720",
+   "name": "I-84 at Medical Springs WB",
+   "lat": 44.87116,
+   "lon": -117.81706,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Medical Springs_pid3347.JPG"
+  },
+  {
+   "id": "world-or-144",
+   "name": "I-84 at Metro Bldg.",
+   "lat": 45.52746,
+   "lon": -122.66069,
+   "url": "https://www.tripcheck.com/roadcams/cams/i84metro_pid588.jpg"
+  },
+  {
+   "id": "world-or-1059",
+   "name": "I-84 at Mission",
+   "lat": 45.60159,
+   "lon": -118.63999,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Mission WB_pid4499.jpg"
+  },
+  {
+   "id": "world-or-1060",
+   "name": "I-84 at Mission",
+   "lat": 45.60159,
+   "lon": -118.63999,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Mission EB_pid4501.jpg"
+  },
+  {
+   "id": "world-or-568",
+   "name": "I-84 at Multnomah Falls Parking",
+   "lat": 45.57908,
+   "lon": -122.12074,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Multnomah Falls Parking_pid2732.JPG"
+  },
+  {
+   "id": "world-or-487",
+   "name": "I-84 at North Powder",
+   "lat": 45.01481,
+   "lon": -117.9191,
+   "url": "https://www.tripcheck.com/roadcams/cams/North Powder_pid2379.JPG"
+  },
+  {
+   "id": "world-or-1431",
+   "name": "I-84 at North Powder",
+   "lat": 45.01481,
+   "lon": -117.9191,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at N Powder S_pid5234.jpg"
+  },
+  {
+   "id": "world-or-953",
+   "name": "I-84 at OR244 Hilgard",
+   "lat": 45.34536,
+   "lon": -118.22511,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at ORE244 Hilgard_pid4287.jpg"
+  },
+  {
+   "id": "world-or-794",
+   "name": "I-84 at Pendleton",
+   "lat": 45.68691,
+   "lon": -118.91574,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pendleton E_pid3650.jpg"
+  },
+  {
+   "id": "world-or-795",
+   "name": "I-84 at Pendleton",
+   "lat": 45.68691,
+   "lon": -118.91574,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pendleton W_pid3653.jpg"
+  },
+  {
+   "id": "world-or-1282",
+   "name": "I-84 at Pendleton",
+   "lat": 45.63972,
+   "lon": -118.68663,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pendleton 215.85 WB_pid4934.jpg"
+  },
+  {
+   "id": "world-or-1283",
+   "name": "I-84 at Pendleton",
+   "lat": 45.63972,
+   "lon": -118.68663,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pendleton 215.85 EB_pid4936.jpg"
+  },
+  {
+   "id": "world-or-1284",
+   "name": "I-84 at Pendleton",
+   "lat": 45.66151,
+   "lon": -118.79025,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pendleton MP210.36 WB_pid4938.jpg"
+  },
+  {
+   "id": "world-or-1285",
+   "name": "I-84 at Pendleton",
+   "lat": 45.66151,
+   "lon": -118.79025,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pendleton MP210.36 EB_pid4940.jpg"
+  },
+  {
+   "id": "world-or-840",
+   "name": "I-84 at Pendleton MP214",
+   "lat": 45.6565,
+   "lon": -118.7168,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pendleton_pid3834.JPG"
+  },
+  {
+   "id": "world-or-841",
+   "name": "I-84 at Pendleton MP214",
+   "lat": 45.6565,
+   "lon": -118.7168,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pendleton MP214_pid3838.JPG"
+  },
+  {
+   "id": "world-or-1286",
+   "name": "I-84 at Pendleton MP215.69",
+   "lat": 45.6418,
+   "lon": -118.68953,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pendleton 215.69W_pid4942.jpg"
+  },
+  {
+   "id": "world-or-1287",
+   "name": "I-84 at Pendleton MP215.69",
+   "lat": 45.6418,
+   "lon": -118.68953,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pendleton 215.69E_pid4944.jpg"
+  },
+  {
+   "id": "world-or-398",
+   "name": "I-84 at Plano Road Interchange",
+   "lat": 44.54953,
+   "lon": -117.42147,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 At Plano Road_pid1662.JPG"
+  },
+  {
+   "id": "world-or-1383",
+   "name": "I-84 at Pleasant Valley",
+   "lat": 44.659,
+   "lon": -117.60101,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pleasant Valley WB_pid5138.jpg"
+  },
+  {
+   "id": "world-or-1384",
+   "name": "I-84 at Pleasant Valley",
+   "lat": 44.659,
+   "lon": -117.60101,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Pleasant Valley EB_pid5140.jpg"
+  },
+  {
+   "id": "world-or-1045",
+   "name": "I-84 at Poverty Flats",
+   "lat": 45.58965,
+   "lon": -118.554,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Poverty Flats WB_pid4471.jpg"
+  },
+  {
+   "id": "world-or-1046",
+   "name": "I-84 at Poverty Flats",
+   "lat": 45.58965,
+   "lon": -118.554,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Poverty Flats EB_pid4473.jpg"
+  },
+  {
+   "id": "world-or-1047",
+   "name": "I-84 at Poverty Flats Gate",
+   "lat": 45.58327,
+   "lon": -118.58935,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Poverty Flats Gate_pid4475.jpg"
+  },
+  {
+   "id": "world-or-1048",
+   "name": "I-84 at Poverty Flats Off Ramp",
+   "lat": 45.58327,
+   "lon": -118.58935,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Poverty Flats Off Ramp_pid4477.jpg"
+  },
+  {
+   "id": "world-or-397",
+   "name": "I-84 at Rye Valley Interchange",
+   "lat": 44.44522,
+   "lon": -117.32564,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 EB at Rye Valley_pid1661.JPG"
+  },
+  {
+   "id": "world-or-211",
+   "name": "I-84 at Snake River",
+   "lat": 44.00876,
+   "lon": -116.94171,
+   "url": "https://www.tripcheck.com/roadcams/cams/Snake River_pid654.JPG"
+  },
+  {
+   "id": "world-or-849",
+   "name": "I-84 at Snake River",
+   "lat": 44.0084,
+   "lon": -116.942,
+   "url": "https://www.tripcheck.com/roadcams/cams/Snake River_pid3870.jpg"
+  },
+  {
+   "id": "world-or-1040",
+   "name": "I-84 at Spring Creek",
+   "lat": 45.3893,
+   "lon": -118.31953,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Spring Creek EB_pid4461.jpg"
+  },
+  {
+   "id": "world-or-791",
+   "name": "I-84 at Stanfield",
+   "lat": 45.7602,
+   "lon": -119.1862,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Stanfield_pid3637.jpg"
+  },
+  {
+   "id": "world-or-658",
+   "name": "I-84 at US97 Biggs Jct.",
+   "lat": 45.6713,
+   "lon": -120.83428,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at US97 Biggs Jct._pid3097.JPG"
+  },
+  {
+   "id": "world-or-210",
+   "name": "I-84 at Weatherby Rest Area",
+   "lat": 44.49611,
+   "lon": -117.3675,
+   "url": "https://www.tripcheck.com/roadcams/cams/Weatherby_pid657.jpg"
+  },
+  {
+   "id": "world-or-1125",
+   "name": "I-84 at Wyeth Scale Ramp",
+   "lat": 45.68788,
+   "lon": -121.70189,
+   "url": "https://www.tripcheck.com/roadcams/cams/I-84 at Wyeth Scale Ramp W_pid4630.jpg"
+  },
+  {
+   "id": "world-or-942",
+   "name": "Idaho - I-84 at US95 Junction EB",
+   "lat": 43.96971,
+   "lon": -116.91239,
+   "url": "https://www.tripcheck.com/roadcams/cams/ID I-84 at US95 Junction EB_pid4245.jpg"
+  },
+  {
+   "id": "world-or-941",
+   "name": "Idaho - I-84 at US95 Junction WB",
+   "lat": 43.96971,
+   "lon": -116.91239,
+   "url": "https://www.tripcheck.com/roadcams/cams/ID I-84 at US95 Junction WB_pid4241.jpg"
+  },
+  {
+   "id": "world-or-940",
+   "name": "Idaho - I-84\u00a0at Black Canyon W",
+   "lat": 43.86522,
+   "lon": -116.77713,
+   "url": "https://www.tripcheck.com/roadcams/cams/ID I-84 at Black Canyon N_pid4237.jpg"
+  },
+  {
+   "id": "world-or-858",
+   "name": "OR201N at I-84 EB Onramp",
+   "lat": 44.25949,
+   "lon": -117.17915,
+   "url": "https://www.tripcheck.com/roadcams/cams/ORE201N at I-84 EB Onramp_pid3907.JPG"
+  },
+  {
+   "id": "world-or-800",
+   "name": "OR201N at I-84 WB Onramp",
+   "lat": 44.25949,
+   "lon": -117.17915,
+   "url": "https://www.tripcheck.com/roadcams/cams/ORE201N at I-84 WB Onramp_pid3674.JPG"
+  },
+  {
+   "id": "world-or-904",
+   "name": "OR222 EB at I-5 NB Ramps",
+   "lat": 43.9181,
+   "lon": -123.01488,
+   "url": "https://www.tripcheck.com/roadcams/cams/ORE222 EB at I-5 SB Ramps_pid4093.jpg"
+  },
+  {
+   "id": "world-or-1262",
+   "name": "RampGate I-84 EB at Union Interchange",
+   "lat": 45.2957,
+   "lon": -118.03969,
+   "url": "https://www.tripcheck.com/roadcams/cams/RampGate I84 EB at Union Interchange_pid4895.jpg"
+  },
+  {
+   "id": "world-or-1263",
+   "name": "RampGate I-84 WB at Union Interchange",
+   "lat": 45.29293,
+   "lon": -118.03509,
+   "url": "https://www.tripcheck.com/roadcams/cams/RampGate I84 WB at Union Interchange_pid4897.jpg"
+  },
+  {
+   "id": "world-or-507",
+   "name": "Salem - Kuebler at I-5",
+   "lat": 44.88536,
+   "lon": -122.99962,
+   "url": "https://www.tripcheck.com/roadcams/cams/Kuebler at I5_pid2474.JPG"
+  },
+  {
+   "id": "world-or-591",
+   "name": "Washington County - Nyberg St at I-5",
+   "lat": 45.3825,
+   "lon": -122.7535,
+   "url": "https://www.tripcheck.com/roadcams/cams/Nyberg St at I-5_pid2848.JPG"
+  }
+ ]
+}

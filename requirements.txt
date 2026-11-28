@@ -1,0 +1,3 @@
+# torch/torchvision are installed separately from the CPU-only index (see the workflow)
+ultralytics==8.4.220
+pillow
