@@ -20,21 +20,21 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+from freightdata.frames import fetch_frame  # noqa: E402
 from freightdata.geo import sun_elevation  # noqa: E402
-from freightdata.net import get  # noqa: E402
 from freightdata.storage import append_csv, append_jsonl, load_state, save_state  # noqa: E402
 
 DAYLIGHT_SUN_DEG = 5
-COUNT_HEADER = ["ts_utc", "camera_id", "provider", "route", "segment", "area",
-                "sun_deg", "cars", "trucks", "trucks_conf50", "buses", "motorcycles"]
+COUNT_HEADER = ["ts_utc", "camera_id", "state", "region", "provider", "route",
+                "segment", "area", "sun_deg", "cars", "trucks", "trucks_conf50",
+                "buses", "motorcycles"]
 RUN_HEADER = ["ts_utc", "cameras", "daylit", "fetched", "new_frames", "bad_images",
               "seconds"]
 
 
 def fetch(cam):
     try:
-        body, ctype = get(cam["url"], timeout=20, retries=1)
-        return cam, body if len(body) > 3000 else None
+        return cam, fetch_frame(cam["url"])
     except Exception:
         return cam, None
 
@@ -87,18 +87,23 @@ def main():
         det = Detector(ROOT / ".models")
         rows, box_records = [], []
         for (cam, im), (n, boxes) in zip(batch, det.count([im for _, im in batch])):
-            rows.append([now.isoformat(), cam["id"], cam["provider"], cam["route"],
-                         cam["segment"], cam["area"], round(cam["sun"], 1),
-                         n["cars"], n["trucks"], n["trucks_conf50"], n["buses"],
-                         n["motorcycles"]])
+            rows.append([now.isoformat(), cam["id"], cam["state"], cam["region"],
+                         cam["provider"], cam["route"], cam["segment"], cam["area"],
+                         round(cam["sun"], 1), n["cars"], n["trucks"],
+                         n["trucks_conf50"], n["buses"], n["motorcycles"]])
             if boxes:
                 box_records.append({"ts": now.isoformat(), "camera_id": cam["id"],
                                     "img": [im.width, im.height], "xywh_conf": boxes})
         if args.dry_run:
             for r in rows[:15]:
                 print(r)
-            print(f"... {len(rows)} rows, {sum(r[8] for r in rows)} trucks, "
-                  f"{sum(r[7] for r in rows)} cars")
+            from collections import Counter
+            print(f"... {len(rows)} rows, {sum(r[10] for r in rows)} trucks, "
+                  f"{sum(r[9] for r in rows)} cars")
+            tried = Counter(c["state"] for c in daylit)
+            got = Counter(c["state"] for c, _ in batch)
+            print("frames fetched by state:",
+                  {s: f"{got[s]}/{tried[s]}" for s in sorted(tried)})
             return
         append_csv("counts", now, COUNT_HEADER, rows)
         append_jsonl("boxes", now, box_records)

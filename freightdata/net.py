@@ -2,12 +2,15 @@
 
 import json
 import time
+import urllib.parse
 import urllib.request
 
 USER_AGENT = "freight-data-collector/1.0 (public research; counts only, images not stored)"
 
 
 def get(url, timeout=30, retries=2):
+    # Some catalogs (e.g. Oregon TripCheck) contain raw spaces in image paths.
+    url = urllib.parse.quote(url, safe=":/?&=%#+,;@~!$'()*")
     last = None
     for attempt in range(retries + 1):
         try:

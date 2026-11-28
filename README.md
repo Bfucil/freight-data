@@ -1,7 +1,8 @@
 # freight-data
 
-Hourly, automated counts of trucks and cars on public highway cameras on the
-US West Coast, plus commercial truck wait times at US land border crossings.
+Hourly, automated counts of trucks and cars on about 2,650 public highway
+cameras across 13 US states plus New England, and commercial truck wait times at US land
+border crossings.
 It runs on GitHub Actions and needs no server.
 
 **Only counts are stored.** Camera images are downloaded, analysed in memory and
@@ -16,14 +17,16 @@ thrown away.
 | Border waits | `data/border/YYYY/MM/DATE.csv` | Hourly | Commercial lanes at every US land crossing: status, delay minutes, lanes open |
 | Run log | `data/runs/YYYY/MM/DATE.csv` | Hourly | Cameras in daylight, fetched, new frames, runtime |
 
-Cameras (`config/cameras.json`, about 1,300) come from the transport departments'
-own catalogs, filtered to freight corridors (I-5, I-10, I-15, I-80, I-84, I-90,
-SR-99, port and border approaches). Each camera is tagged by `segment`:
+Cameras (`config/cameras.json`) come from the transport departments' own
+catalogs: CA, WA, OR, TX, IA, GA, FL, AZ, NV, ID, LA, PA, CT and New England.
+They're filtered to interstates (plus key freight routes), thinned to one camera
+per 4 km of each route, and capped per state so the national picture isn't
+dominated by one state. Each camera is tagged with `state`, `region` and `segment`:
 
 - `rural`: long-haul freight dominates
-- `metro`: commuter baseline (capped at 12 per metro area)
-- `port`: Port of Los Angeles and Long Beach approaches
-- `border`: Otay Mesa commercial crossing
+- `metro`: commuter baseline (capped at 10 per metro area)
+- `port`: LA/Long Beach, Houston, Savannah, Jacksonville approaches
+- `border`: Laredo, El Paso, Otay Mesa, Nogales commercial crossings
 
 Rebuild the list with `python scripts/select_cameras.py`.
 
@@ -51,6 +54,11 @@ python scripts/collect_cameras.py --ignore-sun --limit 40 --dry-run   # quick te
 - Oregon Department of Transportation: camera courtesy of ODOT (TripCheck). The
   camera inventory comes via the MIT-licensed
   [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) catalog.
+- Texas Department of Transportation (TxDOT), ITS camera snapshots
+- Iowa Department of Transportation, traffic cameras (open data, CC BY 4.0)
+- 511 traveller information systems of Georgia, Florida, Arizona, Nevada, Idaho,
+  Louisiana, Pennsylvania, Connecticut and New England (Vermont, New Hampshire,
+  Maine)
 - U.S. Customs and Border Protection, Border Wait Times (public domain)
 
 Derived counts in `data/` are published for research. Check each agency's terms
