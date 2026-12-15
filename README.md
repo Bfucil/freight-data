@@ -1,5 +1,7 @@
 # freight-data
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=highway-truck-counts,us-border-wait-trucks)
+
 Hourly, automated counts of trucks and cars on about 2,650 public highway
 cameras across 13 US states plus New England, and commercial truck wait times at US land
 border crossings.
